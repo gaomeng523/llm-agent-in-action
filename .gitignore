@@ -1,0 +1,31 @@
+# 本地参考课件（避免大文件限制与版权风险）
+*.pdf
+LangChain课件/
+
+# 环境变量与密钥（切勿上传 API Key）
+.env
+.env.*
+!.env.example
+
+# Python 虚拟环境与缓存
+.venv/
+venv/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# 本地向量库与持久化测试数据
+chroma_db/
+*.db
+*.sqlite
+*.sqlite3
+
+# 编辑器与系统文件
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
